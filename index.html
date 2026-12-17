@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coffea — freshly brewed coffee, desserts and roasted coffee beans.">
+  <title>Coffea — The richest coffee in the city</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" id="home">
+      <header class="header">
+        <a class="logo" href="#home">coffea</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#home">HOME</a><a href="#coffee">COFFEE</a><a href="#dessert">BAKERY</a>
+          <a href="#shop">SHOP</a><a href="#about">ABOUT</a><a href="#login">LOGIN</a>
+        </nav>
+        <a class="search" href="#shop" aria-label="Search products"><span></span></a>
+      </header>
+      <div class="hero-copy">
+        <p class="welcome">WELCOME</p>
+        <h1>We serve the<br>richest coffee in<br>the city!</h1>
+        <p class="hero-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+        <a class="order-button" href="#coffee">Order Now</a>
+      </div>
+    </section>
+
+    <nav class="categories" aria-label="Coffee categories">
+      <a href="#coffee"><span class="category-icon">☕</span><span>Hot Coffee</span></a>
+      <a href="#coffee"><span class="category-icon">▤</span><span>Cold Coffee</span></a>
+      <a href="#coffee"><span class="category-icon">☰</span><span>Cup Coffee</span></a>
+      <a href="#dessert"><span class="category-icon">♧</span><span>Dessert</span></a>
+    </nav>
+
+    <section class="products-section" id="coffee">
+      <div class="section-heading">OUR SPECIAL COFFEE</div>
+      <div class="product-wrap">
+        <button class="slider-arrow prev" aria-label="Previous coffee">‹</button>
+        <div class="product-grid">
+          <article class="product"><div class="product-image"><img src="img/coffee-1.jpg" alt="Lungo coffee in a blue cup"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/coffee-2.jpg" alt="Black coffee with green leaves"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/coffee-3.jpg" alt="Latte in a glass cup"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/coffee-4.jpg" alt="Coffee with latte art"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+        </div>
+        <button class="slider-arrow next" aria-label="Next coffee">›</button>
+      </div>
+    </section>
+
+    <section class="products-section dessert-section" id="dessert">
+      <div class="section-heading">OUR SPECIAL DESSERT</div>
+      <div class="product-wrap">
+        <button class="slider-arrow prev" aria-label="Previous desserts">‹</button>
+        <div class="product-grid">
+          <article class="product"><div class="product-image"><img src="img/dessert-1.jpg" alt="Two coffees on a wooden table"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/dessert-2.jpg" alt="Coffee on a rustic wooden table"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/dessert-3.jpg" alt="Latte art in a white cup"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+          <article class="product"><div class="product-image"><img src="img/dessert-4.jpg" alt="Cappuccino on a wooden table"><button class="heart" aria-label="Add to favorites">♡</button></div><h2>Lungo coffee</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p><div class="product-bottom"><strong>Rs. 200</strong><a href="#login">Order Now</a></div></article>
+        </div>
+        <button class="slider-arrow next" aria-label="Next desserts">›</button>
+      </div>
+    </section>
+
+    <section class="beans-promo" id="shop">
+      <img class="promo-left" src="img/promo-left.jpg" alt="">
+      <div class="promo-copy"><h2>Check Out Our Best<br>Coffee Beans</h2><a href="#newsletter">Explore Our Products <span>»</span></a></div>
+      <img class="promo-right" src="img/promo-right.jpg" alt="Coffee beans">
+    </section>
+
+    <section class="testimonials" id="about">
+      <div class="section-heading">Come and Join<br>OUR HAPPY CUSTOMERS</div>
+      <div class="reviews">
+        <article class="review"><div class="review-person"><img src="img/avatar-1.jpg" alt=""><div><strong>James Smith</strong><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></article>
+        <article class="review"><div class="review-person"><img src="img/avatar-2.jpg" alt=""><div><strong>James Smith</strong><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></article>
+        <article class="review"><div class="review-person"><img src="img/avatar-3.jpg" alt=""><div><strong>James Smith</strong><small>Entrepreneur</small></div><span class="stars">★★★★★</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></article>
+      </div>
+      <div class="dots"><span class="selected"></span><span></span><span></span></div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <img class="newsletter-left" src="img/newsletter-left.jpg" alt="">
+      <div class="newsletter-content"><h2>Join in and get 15% off!</h2><p>Subscribe to our newsletter and get 15% off your order.</p>
+        <form class="subscribe-form"><label class="sr-only" for="email">Email address</label><span class="mail-icon">✉</span><input id="email" type="email" placeholder="Email address" required><button type="submit">Subscribe</button></form>
+        <p class="form-message" aria-live="polite"></p>
+      </div>
+      <img class="newsletter-right" src="img/newsletter-right.jpg" alt="">
+    </section>
+  </main>
+  <footer class="footer" id="login"><div>Privacy policy</div><div>Order ahead</div><div>About us</div><div>Sell on Coffea</div><div>© 2026 COFFEA</div></footer>
+</body>
+</html>
